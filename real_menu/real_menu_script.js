@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
 	// Keep notifications at least five seconds apart and no more than ten minutes apart.
 	const minimumDelay = 5 * 1000;
-	const maximumDelay = 10 * 60 * 1000;
+	const maximumDelay =  60 * 1000;
 	// Ignore missing or invalid entries so the display always has usable text.
 	const messages = Array.isArray(window.randomMessages)
 		? window.randomMessages.filter((message) => typeof message === "string" && message.trim())
