@@ -1,5 +1,5 @@
 body {
-    background: linear-gradient(to bottom, #000000, yellow); /*Couleur de fond de pages en dégradé*/
+    background: linear-gradient(to bottom, #000000, rgb(255, 215, 0)); /*Couleur de fond de pages en dégradé*/
     background-attachment: fixed; /*Pour éviter les duplicates*/
 }
 .white{
